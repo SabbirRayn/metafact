@@ -12,6 +12,8 @@
 
 ---
 
+![MetaFact](cover.webp)
+
 ## Overview
 
 MetaFact restores and manages PDF metadata after documents pass through team edits. Its core rule is strict non-interference: fields it does not touch remain byte-for-byte identical.
@@ -30,8 +32,6 @@ Python - pypdf - custom XMP engine - Apps Script + Sheets licensing
 ## My role
 
 Designed and built end to end, including the metadata engine and licensing system.
-
-<!-- Screenshots: add an images/ folder and reference them here. Blur client/internal data before publishing. -->
 
 ---
 
